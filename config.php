@@ -13,8 +13,8 @@ define('MAX_ATTEMPTS', 1000);
 define('REDIRECT_URL', 'https://www.google.com');
 
 // Telegram Bot API Credentials
-define('TELEGRAM_BOT_TOKEN', '8800698320:AAFnKOFnM_DSonQRio64h6oFirv3cM3QWNU');
-define('TELEGRAM_CHAT_ID', '8689206967');
+define('TELEGRAM_BOT_TOKEN', '');
+define('TELEGRAM_CHAT_ID', '');
 
 // EmailJS Credentials
 define('EMAILJS_SERVICE_ID', '');
